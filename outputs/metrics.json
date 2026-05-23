@@ -1,0 +1,33 @@
+{
+  "roc_auc": 0.9824,
+  "average_precision": 0.8547,
+  "confusion_matrix": [
+    [
+      1912,
+      20
+    ],
+    [
+      12,
+      56
+    ]
+  ],
+  "true_positives": 56,
+  "false_positives": 20,
+  "false_negatives": 12,
+  "true_negatives": 1912,
+  "feature_importances": {
+    "air_temp_k": 0.0202,
+    "proc_temp_k": 0.017,
+    "rot_speed_rpm": 0.1359,
+    "torque_nm": 0.1629,
+    "tool_wear_min": 0.1592,
+    "type_encoded": 0.0057,
+    "temp_diff": 0.0408,
+    "power_estimate": 0.1184,
+    "efficiency_ratio": 0.1709,
+    "wear_rate": 0.0674,
+    "heat_dissipation": 0.1015
+  },
+  "cv_roc_auc": 0.9766,
+  "cv_avg_pr": 0.8183
+}
